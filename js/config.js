@@ -3,7 +3,7 @@
    (Project Settings -> API). See README.md. Use the "anon public" key only - never the service_role key. */
 window.GAME_CONFIG={
   supabase:{
-    url:"https://fxhrbquxfylsdltwxdgv.supabase.co/rest/v1/",   // e.g. "https://abcdefgh.supabase.co"
+    url:"https://fxhrbquxfylsdltwxdgv.supabase.co/rest/v1",   // e.g. "https://abcdefgh.supabase.co"
     key:"sb_publishable_Z8491RaP8p-yw_yKrLNMRg_4bfRc2gU"    // the anon public key
   }
 };
