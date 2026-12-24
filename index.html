@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Dino Brawl – Ultimate Extinction</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<div id="stage"><canvas id="c"></canvas>
+<div id="mm">
+ <div class="mm-top"><button class="ic" title="Settings" onclick="setUI()">⚙️</button><button class="ic" title="How to play" onclick="state='controls'">❓</button><button class="ic" id="mus" title="Music" onclick="MUTE.m=!MUTE.m;MUTE.m?stopMus():music()">🔊</button></div>
+ <button id="chip" class="chip" title="Your profile" onclick="profUI()"><span id="chav">🦖</span><span class="ct"><b id="chname">Player</b><small id="chcoins">🪙 0</small></span></button>
+ <button class="shopb" onclick="shopUI()"><span class="sh-ic">🛒</span><span class="ct"><b>DINO SHOP</b><small>Skins · effects · avatars</small></span><em>NEW</em></button>
+ <div class="modes">
+  <button class="play" onclick="start(1)">▶ PLAY vs BOT</button>
+  <div class="row3"><button class="m m1" onclick="start(0)">👥 2 Players</button><button class="m m2" onclick="start(2)">⚔️ 2v2</button><button class="m m3" onclick="start(3)">🔥 Free-for-all</button></div>
+  <div class="row2"><button class="m m4" onclick="netUI()">🌐 Online</button><button class="m m5" id="diffbtn" onclick="DF=(DF+1)%3">🤖 Bots: Normal</button></div>
+ </div>
+</div>
+<div id="bk" hidden><button class="back" onclick="goBack()">← Back</button></div>
+<div id="ts" hidden><div class="pc"><b>P1</b><button onclick="tk('KeyA')">◀</button><button onclick="tk('KeyD')">▶</button><button onclick="tk('KeyS')">⚔ Weapon</button></div><div class="mid"><button class="m m4" onclick="tk('KeyW')">🗺 Map</button><button class="m m5" id="hzb1" onclick="toggleHZ()">☠ Hazards: ON</button></div><button class="play" onclick="reMatch()">⚔ FIGHT!</button><div class="pc"><b>P2</b><button onclick="tk('ArrowLeft')">◀</button><button onclick="tk('ArrowRight')">▶</button><button onclick="tk('ArrowDown')">⚔ Weapon</button></div></div>
+<div id="mp" hidden><button class="back" onclick="state='select'">← Back</button><div class="mpb"><button class="m m5" id="hzb2" onclick="toggleHZ()">☠ Hazards: ON</button><button class="play" onclick="mapOK()">✔ Use this map</button></div></div>
+<div id="ov" hidden><button class="play" onclick="reMatch()">⟳ Rematch</button><button class="m m5" onclick="state='menu'">☰ Menu</button></div>
+</div>
+<div id="md" hidden></div>
+<div id="tc" hidden><div id="jp"><i id="jk"></i></div><div id="ab"><b data-a="j1">JUMP</b><b data-a="a">LIGHT</b><b data-a="h">HEAVY</b><b data-a="s">SPECIAL</b><b data-a="x">DODGE</b><b data-a="e">GRAB</b></div><b id="tp" onclick="if(state==='play'&&!NET.on)paused=!paused">⏸</b><b id="tq" onclick="paused=false;state='menu'">✕</b></div>
+<div id="rot">📱 Rotate your phone sideways for the best view</div>
+
+<noscript>Dino Brawl needs JavaScript enabled.</noscript>
+<script src="js/config.js"></script>
+<script src="js/atlases.js"></script>
+<script src="js/core.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/data.js"></script>
+<script src="js/arena-kit.js"></script>
+<script src="js/arenas.js"></script>
+<script src="js/dinosaurs.js"></script>
+<script src="js/controls.js"></script>
+<script src="js/settings.js"></script>
+<script src="js/profile.js"></script>
+<script src="js/cloud.js"></script>
+<script src="js/shop.js"></script>
+<script src="js/online.js"></script>
+<script src="js/fighters.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/animation.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/arena-system.js"></script>
+<script src="js/touch-ui.js"></script>
+<script src="js/render.js"></script>
+<script src="js/main.js"></script>
+</body></html>
